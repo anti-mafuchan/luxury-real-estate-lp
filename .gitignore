@@ -1,0 +1,13 @@
+.DS_Store
+node_modules/
+.venv/
+env/
+.env
+*.log
+.gemini/
+.agent/
+.agents/
+brain/
+walkthrough.md
+task.md
+implementation_plan.md

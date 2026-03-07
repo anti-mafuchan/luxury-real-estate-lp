@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CONTACT | 蒼天建築</title>
+    <link rel="stylesheet" href="styles/main.css">
+    <style>
+        .contact-header {
+            height: 80vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('assets/images/garden.png');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            color: #fff;
+            position: relative;
+        }
+
+        .contact-header__phrase {
+            font-family: var(--font-heading);
+            font-size: 1.8rem;
+            margin-top: 2rem;
+            letter-spacing: 0.5rem;
+            opacity: 0.9;
+            text-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+        }
+
+        .contact-content {
+            padding: 10rem 5%;
+            background-color: var(--color-bg);
+        }
+
+        .contact-form-container {
+            max-width: 900px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1.5fr;
+            gap: 5rem;
+        }
+
+        .contact-info h2 {
+            font-size: 2.5rem;
+            margin-bottom: 2rem;
+            line-height: 1.4;
+        }
+
+        .contact-info p {
+            font-family: var(--font-heading);
+            font-size: 1.1rem;
+            color: var(--color-text-muted);
+            margin-bottom: 3rem;
+        }
+
+        .shippori-text {
+            font-family: var(--font-heading);
+            letter-spacing: 0.05rem;
+        }
+
+        .form-group {
+            margin-bottom: 3rem;
+            position: relative;
+        }
+
+        .form-label {
+            display: block;
+            font-size: 0.75rem;
+            letter-spacing: 0.15rem;
+            margin-bottom: 1rem;
+            color: var(--color-secondary);
+            font-family: var(--font-accent);
+            text-transform: uppercase;
+        }
+
+        .form-input {
+            width: 100%;
+            padding: 1rem 0;
+            background: transparent;
+            border: none;
+            border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+            font-family: inherit;
+            font-size: 1.1rem;
+            transition: var(--transition);
+            color: var(--color-primary);
+        }
+
+        .form-input:focus {
+            outline: none;
+            border-bottom: 1px solid var(--color-secondary);
+        }
+
+        .form-submit {
+            display: inline-block;
+            margin-top: 2rem;
+            padding: 1.2rem 4rem;
+            background: var(--color-primary);
+            color: #fff;
+            border: 1px solid var(--color-primary);
+            font-family: var(--font-heading);
+            letter-spacing: 0.3rem;
+            cursor: pointer;
+            transition: var(--transition);
+            width: fit-content;
+        }
+
+        .form-submit:hover {
+            background: transparent;
+            color: var(--color-primary);
+        }
+
+        textarea.form-input {
+            height: 120px;
+            resize: none;
+        }
+
+        @media (max-width: 900px) {
+            .contact-form-container {
+                grid-template-columns: 1fr;
+                gap: 3rem;
+            }
+
+            .contact-info h2 {
+                font-size: 2rem;
+            }
+
+            .form-submit {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="custom-cursor"></div>
+    <header>
+        <div class="logo">蒼天建築</div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="concept.html">CONCEPT</a></li>
+                <li><a href="gallery.html">GALLERY</a></li>
+                <li><a href="contact.html">CONTACT</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="contact-header">
+            <h1 class="reveal" style="font-size: 4rem; letter-spacing: 0.8rem;">お問い合わせ</h1>
+            <p class="reveal"
+                style="font-family: var(--font-accent); margin-top: 0.5rem; letter-spacing: 0.5rem; opacity: 0.7;">
+                INQUIRY</p>
+            <div class="contact-header__phrase reveal">
+                理想を語り合い、<br>共に創り上げる唯一無二の邸宅。
+            </div>
+        </section>
+
+        <section class="contact-content reveal">
+            <div class="contact-form-container">
+                <div class="contact-info">
+                    <h2>その一歩が、<br>理想の始まり。</h2>
+                    <p>
+                        お客様の想いを形にするために、丁寧にお話を伺います。建築のご相談、資料請求、モデルハウスの見学予約など、お気軽にお問い合わせください。
+                    </p>
+                    <div style="font-size: 0.9rem; opacity: 0.6; font-family: var(--font-heading);">
+                        <p style="margin-bottom: 0.5rem;">TEL: 03-XXXX-XXXX</p>
+                        <p>受付時間: 10:00 - 18:00 (水曜定休)</p>
+                    </div>
+                </div>
+
+                <form id="contactForm">
+                    <div class="form-group">
+                        <label class="form-label">Name</label>
+                        <input type="text" class="form-input shippori-text" required placeholder="お名前">
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Email Address</label>
+                        <input type="email" class="form-input shippori-text" required placeholder="メールアドレス">
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Subject</label>
+                        <select class="form-input shippori-text">
+                            <option>新築のご相談</option>
+                            <option>平屋モデルの見学</option>
+                            <option>資料請求</option>
+                            <option>その他</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Message</label>
+                        <textarea class="form-input shippori-text" placeholder="ご相談内容をご記入ください"></textarea>
+                    </div>
+                    <button type="submit" class="form-submit">SEND MESSAGE</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-logo">蒼天建築</div>
+        <ul class="footer-nav">
+            <li><a href="index.html">HOME</a></li>
+            <li><a href="concept.html">CONCEPT</a></li>
+            <li><a href="gallery.html">GALLERY</a></li>
+            <li><a href="contact.html">CONTACT</a></li>
+        </ul>
+        <p class="copyright">&copy; 2026 SOTEN ARCHITECTURE. ALL RIGHTS RESERVED.</p>
+    </footer>
+
+    <script src="scripts/main.js"></script>
+</body>
+
+</html>

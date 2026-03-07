@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>邸宅の真髄 | 蒼天建築</title>
+    <link rel="stylesheet" href="styles/main.css">
+    <style>
+        .hero {
+            height: 100vh;
+            background: linear-gradient(rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.2)), url('assets/images/hero.png');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #fff;
+            position: relative;
+            overflow: hidden;
+            padding: 0 5%;
+        }
+
+        .hero__container {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8vw;
+            width: 100%;
+            max-width: 1200px;
+            margin-top: -5vh;
+            /* Center slightly higher to avoid overlap with subtext */
+        }
+
+        .hero__side-text {
+            writing-mode: vertical-rl;
+            font-size: 2.2rem;
+            letter-spacing: 0.3rem;
+            opacity: 0.8;
+            font-family: var(--font-heading);
+            height: fit-content;
+            line-height: 1.5;
+        }
+
+        .vertical-text {
+            writing-mode: vertical-rl;
+            font-size: clamp(3rem, 8vw, 5.5rem);
+            /* Adjust size for Q-count effect */
+            letter-spacing: 0.5rem;
+            line-height: 1.2;
+            font-family: var(--font-heading);
+            font-weight: 700;
+            text-shadow: 0 0 30px rgba(0, 0, 0, 0.5);
+            max-height: 80vh;
+        }
+
+        .hero__sub {
+            position: absolute;
+            bottom: 15vh;
+            /* Use vh for better responsiveness */
+            left: 50%;
+            transform: translateX(-50%);
+            font-family: var(--font-accent);
+            letter-spacing: 0.8rem;
+            font-size: 1.1rem;
+            opacity: 0.8;
+            text-align: center;
+            width: 100%;
+            pointer-events: none;
+        }
+
+        .scroll-indicator {
+            position: absolute;
+            bottom: 30px;
+            left: 50%;
+            transform: translateX(-50%);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 10px;
+            opacity: 0.7;
+        }
+
+        @media (max-width: 1024px) {
+            .hero__container {
+                gap: 5vw;
+            }
+
+            .hero__side-text {
+                font-size: 0.8rem;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .hero__container {
+                gap: 4vw;
+            }
+
+            .hero__side-text {
+                display: none;
+            }
+
+            /* Hide side text on mobile for clarity */
+            .vertical-text {
+                font-size: 2.8rem;
+                letter-spacing: 0.6rem;
+                line-height: 1.6;
+            }
+
+            .hero__sub {
+                bottom: 120px;
+                font-size: 0.9rem;
+                letter-spacing: 0.4rem;
+            }
+        }
+
+        .scroll-line {
+            width: 1px;
+            height: 60px;
+            background: #fff;
+            animation: scrollLine 2s infinite;
+        }
+
+        @keyframes scrollLine {
+            0% {
+                transform: scaleY(0);
+                transform-origin: top;
+            }
+
+            50% {
+                transform: scaleY(1);
+                transform-origin: top;
+            }
+
+            50.1% {
+                transform: scaleY(1);
+                transform-origin: bottom;
+            }
+
+            100% {
+                transform: scaleY(0);
+                transform-origin: bottom;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="custom-cursor"></div>
+
+    <header>
+        <div class="logo">蒼天建築</div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="concept.html">CONCEPT</a></li>
+                <li><a href="gallery.html">GALLERY</a></li>
+                <li><a href="contact.html">CONTACT</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero__container">
+                <div class="hero__side-text reveal">
+                    時の流れを忘れ、<br>自然と響き合う。
+                </div>
+                <h1 class="vertical-text reveal">
+                    静穏と品格が<br>交差する場所
+                </h1>
+                <div class="hero__side-text reveal">
+                    美しき意匠が、<br>日常を特別に変える。
+                </div>
+            </div>
+            <p class="hero__sub reveal">THE ESSENCE OF RESIDENCE</p>
+            <div class="scroll-indicator">
+                <span>SCROLL</span>
+                <div class="scroll-line"></div>
+            </div>
+        </section>
+
+        <section style="padding: 10rem 5%; text-align: center;">
+            <div class="reveal">
+                <h2 style="font-size: 2.5rem; margin-bottom: 2rem;">究極の平屋と出会う</h2>
+                <p style="max-width: 800px; margin: 0 auto; color: var(--color-text-muted);">
+                    日本の伝統美を現代の感性で再解釈。ワンフロアが生み出す圧倒的な開放感と、庭園と一体となる暮らしをご提案します。
+                </p>
+                <a href="concept.html"
+                    style="display: inline-block; margin-top: 3rem; border: 1px solid var(--color-secondary); padding: 1rem 3rem; color: var(--color-secondary);">VIEW
+                    CONCEPT</a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-logo">蒼天建築</div>
+        <ul class="footer-nav">
+            <li><a href="index.html">HOME</a></li>
+            <li><a href="concept.html">CONCEPT</a></li>
+            <li><a href="gallery.html">GALLERY</a></li>
+            <li><a href="contact.html">CONTACT</a></li>
+        </ul>
+        <p class="copyright">&copy; 2026 SOTEN ARCHITECTURE. ALL RIGHTS RESERVED.</p>
+    </footer>
+
+    <script src="scripts/main.js"></script>
+</body>
+
+</html>

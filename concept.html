@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CONCEPT | 蒼天建築</title>
+    <link rel="stylesheet" href="styles/main.css">
+    <style>
+        .concept-header {
+            height: 80vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url('assets/images/philosophy_bg.png');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            color: #fff;
+            position: relative;
+        }
+
+        .concept-header__phrase {
+            font-family: var(--font-heading);
+            font-size: 1.8rem;
+            margin-top: 2rem;
+            letter-spacing: 0.5rem;
+            opacity: 0.9;
+            text-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+        }
+
+        .shippori-text {
+            font-family: var(--font-heading);
+            font-size: 1.15rem;
+            color: var(--color-primary);
+            line-height: 2.2;
+            margin-bottom: 0;
+            display: block;
+            letter-spacing: 0.05rem;
+        }
+
+        .concept-grid {
+            display: grid;
+            grid-template-columns: 1.25fr 0.75fr;
+            gap: 0;
+            align-items: center;
+        }
+
+        .concept-grid--reverse {
+            grid-template-columns: 0.75fr 1.25fr;
+        }
+
+        .concept-img {
+            height: 80vh;
+            background-size: cover;
+            background-position: center;
+        }
+
+        .concept-text {
+            padding: 10%;
+        }
+
+        .concept-text h2 {
+            font-size: 2.5rem;
+            margin-bottom: 2rem;
+            line-height: 1.4;
+        }
+
+        .accent-num {
+            font-family: var(--font-accent);
+            font-size: 4rem;
+            color: var(--color-secondary);
+            opacity: 0.3;
+            display: block;
+            margin-bottom: -1rem;
+        }
+
+        @media (max-width: 768px) {
+            .concept-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .concept-img {
+                height: 50vh;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="custom-cursor"></div>
+    <header>
+        <div class="logo">蒼天建築</div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="concept.html">CONCEPT</a></li>
+                <li><a href="gallery.html">GALLERY</a></li>
+                <li><a href="contact.html">CONTACT</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="concept-header">
+            <h1 class="reveal" style="font-size: 4rem; letter-spacing: 0.8rem;">建築哲学</h1>
+            <p class="reveal"
+                style="font-family: var(--font-accent); margin-top: 0.5rem; letter-spacing: 0.5rem; opacity: 0.7;">
+                PHILOSOPHY</p>
+            <div class="concept-header__phrase reveal">
+                伝統と現代が響き合う、唯一無二の静寂。
+            </div>
+        </section>
+
+        <section class="concept-grid">
+            <div class="concept-img" style="background-image: url('assets/images/hiraya.png');"></div>
+            <div class="concept-text reveal">
+                <span class="accent-num">01</span>
+                <h2>庭との境界を<br>曖昧にする</h2>
+                <p class="shippori-text">
+                    日本古来の「縁側」の思想に基づき、室内と屋外をゆるやかにつなぎます。四季の移ろいを肌で感じ、光と風を計算し尽くした設計。それは、呼吸するような住まいです。
+                </p>
+            </div>
+        </section>
+
+        <section class="concept-grid">
+            <div class="concept-img" style="background-image: url('assets/images/bath.png');"></div>
+            <div class="concept-text reveal">
+                <span class="accent-num">02</span>
+                <h2>五感を解き放つ<br>私的な静寂</h2>
+                <p class="shippori-text">
+                    檜の香りに包まれ、雪景色や苔庭を愛でる。一日の疲れを癒す場所から、心を整える儀式の場所へ。それは、日常の中に組み込まれた究極のリラクゼーション。プライベートな時間を豊かに彩ります。
+                </p>
+            </div>
+        </section>
+
+        <section class="concept-grid concept-grid--reverse">
+            <div class="concept-text reveal">
+                <span class="accent-num">03</span>
+                <h2>静謐が育む<br>創造の瞬間</h2>
+                <p class="shippori-text">
+                    自然の借景をワークスペースの一部に。光の移ろいとともに思考を深め、研ぎ澄まされた集中力を生む空間設計。静寂の中に響く木の質感と、モダンな機能性が高次元で調和します。
+                </p>
+            </div>
+            <div class="concept-img" style="background-image: url('assets/images/study.png');"></div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-logo">蒼天建築</div>
+        <ul class="footer-nav">
+            <li><a href="index.html">HOME</a></li>
+            <li><a href="concept.html">CONCEPT</a></li>
+            <li><a href="gallery.html">GALLERY</a></li>
+            <li><a href="contact.html">CONTACT</a></li>
+        </ul>
+        <p class="copyright">&copy; 2026 SOTEN ARCHITECTURE. ALL RIGHTS RESERVED.</p>
+    </footer>
+
+    <script src="scripts/main.js"></script>
+</body>
+
+</html>

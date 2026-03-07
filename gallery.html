@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GALLERY | 蒼天建築</title>
+    <link rel="stylesheet" href="styles/main.css">
+    <style>
+        .gallery-header {
+            height: 80vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url('assets/images/night.png');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            color: #fff;
+            position: relative;
+        }
+
+        .gallery-header__phrase {
+            font-family: var(--font-heading);
+            font-size: 1.8rem;
+            margin-top: 2rem;
+            letter-spacing: 0.5rem;
+            opacity: 0.9;
+            text-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+        }
+
+        .gallery-grid {
+            display: flex;
+            flex-direction: column;
+            gap: 0;
+            padding: 0;
+        }
+
+        .gallery-section {
+            display: grid;
+            grid-template-columns: 1.25fr 0.75fr;
+            align-items: center;
+            min-height: 80vh;
+            overflow: hidden;
+        }
+
+        .gallery-section--reverse {
+            grid-template-columns: 0.75fr 1.25fr;
+        }
+
+        .gallery-img {
+            height: 80vh;
+            background-size: cover;
+            background-position: center;
+            transition: var(--transition);
+        }
+
+        .gallery-section:hover .gallery-img {
+            transform: scale(1.02);
+        }
+
+        .gallery-text {
+            padding: 10%;
+        }
+
+        .gallery-text h3 {
+            font-size: 2.2rem;
+            margin-bottom: 1.5rem;
+            font-family: var(--font-heading);
+            color: var(--color-primary);
+        }
+
+        .shippori-text {
+            font-family: var(--font-heading);
+            font-size: 1.65rem;
+            color: var(--color-primary);
+            line-height: 2.2;
+            letter-spacing: 0.05rem;
+        }
+
+        .accent-num {
+            font-family: var(--font-accent);
+            font-size: 4rem;
+            color: var(--color-secondary);
+            opacity: 0.2;
+            display: block;
+            margin-bottom: -1rem;
+        }
+
+        @media (max-width: 768px) {
+            .gallery-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .gallery-item.wide {
+                grid-column: auto;
+            }
+
+            .gallery-item {
+                height: 40vh;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="custom-cursor"></div>
+    <header>
+        <div class="logo">蒼天建築</div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="concept.html">CONCEPT</a></li>
+                <li><a href="gallery.html">GALLERY</a></li>
+                <li><a href="contact.html">CONTACT</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="gallery-header">
+            <h1 class="reveal" style="font-size: 3rem;">建築実例</h1>
+            <p class="reveal" style="font-family: var(--font-accent); margin-top: 1rem; letter-spacing: 0.3rem;">
+                ARCHIVES</p>
+            <div class="gallery-header__phrase reveal">
+                時を超えて愛される、<br>美しき意匠の軌跡。
+            </div>
+        </section>
+
+        <section class="gallery-grid">
+            <div class="gallery-section reveal">
+                <div class="gallery-img" style="background-image: url('assets/images/hero.png');"></div>
+                <div class="gallery-text">
+                    <span class="accent-num">01</span>
+                    <h3>水盤の邸</h3>
+                    <p class="shippori-text">
+                        水盤と建築が一体となり、空を映し出す静寂の邸宅。水面に反射する光が時間とともに移ろい、住まい全体に奥行きと瑞々しさをもたらします。洗練された直線的な美しさと、揺らめく水面が響き合う革新的な空間設計です。<br>
+                        <small style="opacity: 0.6; font-size: 1rem;">Modern Residence / 2025</small>
+                    </p>
+                </div>
+            </div>
+
+            <div class="gallery-section gallery-section--reverse reveal">
+                <div class="gallery-text">
+                    <span class="accent-num">02</span>
+                    <h3>苔庭と平屋</h3>
+                    <p class="shippori-text">
+                        深い軒下から、刻々と表情を変える苔庭をゆったりと眺める。日本の伝統的な美意識を現代のライフスタイルに合わせて削ぎ落とし、究極の平屋暮らしを実現。室内外が緩やかに溶け合う、圧倒的な解放感に包まれます。<br>
+                        <small style="opacity: 0.6; font-size: 1rem;">Flat House / 2024</small>
+                    </p>
+                </div>
+                <div class="gallery-img" style="background-image: url('assets/images/hiraya.png');"></div>
+            </div>
+
+            <div class="gallery-section reveal">
+                <div class="gallery-img" style="background-image: url('assets/images/interior.png');"></div>
+                <div class="gallery-text">
+                    <span class="accent-num">03</span>
+                    <h3>光の吹き抜け</h3>
+                    <p class="shippori-text">
+                        高くとられた天窓から、リビング全体に降り注ぐ柔らかな自然光。厳選された木の質感が光に映え、垂直方向への広がりが住む人の感性を心地よく刺激します。開放的でありながら、適度な包容力を兼ね備えた憩いの場。<br>
+                        <small style="opacity: 0.6; font-size: 1rem;">Interior Space Plan</small>
+                    </p>
+                </div>
+            </div>
+
+            <div class="gallery-section gallery-section--reverse reveal">
+                <div class="gallery-text">
+                    <span class="accent-num">04</span>
+                    <h3>雪見の湯処</h3>
+                    <p class="shippori-text">
+                        檜の芳醇な香りに身を委ね、窓の外に広がる白銀の世界を独占する。日常の喧騒を離れ、四季折々の美しい情景と対話する至福のバスタイム。蒼天建築が提案する、心身を解き放つ究極のプライベート・スパです。<br>
+                        <small style="opacity: 0.6; font-size: 1rem;">Private Onsen / 2025</small>
+                    </p>
+                </div>
+                <div class="gallery-img" style="background-image: url('assets/images/bath.png');"></div>
+            </div>
+
+            <div class="gallery-section reveal">
+                <div class="gallery-img" style="background-image: url('assets/images/tearoom.png');"></div>
+                <div class="gallery-text">
+                    <span class="accent-num">05</span>
+                    <h3>禅の茶室</h3>
+                    <p class="shippori-text">
+                        静寂そのものの中に身を置き、ただ一服の茶を点てる贅沢。余計な装飾を徹底的に排した空間が、現代人が忘れがちな心のゆとりを取り戻させます。研ぎ澄まされた精神状態へと導く、精神性の高い和の様式美。<br>
+                        <small style="opacity: 0.6; font-size: 1rem;">Traditional Washitsu Design</small>
+                    </p>
+                </div>
+            </div>
+
+            <div class="gallery-section gallery-section--reverse reveal">
+                <div class="gallery-text">
+                    <span class="accent-num">06</span>
+                    <h3>借景の書斎</h3>
+                    <p class="shippori-text">
+                        机前に広がる壮大な庭園を借景として取り込み、深い思考に没入する。自然の移ろいを感じながら、新たな創造性を刺激する至高の書斎空間。機能美と情緒が完璧なバランスで融合した、知的な基地としての役割。<br>
+                        <small style="opacity: 0.6; font-size: 1rem;">Creative Home Office</small>
+                    </p>
+                </div>
+                <div class="gallery-img" style="background-image: url('assets/images/study.png');"></div>
+            </div>
+
+            <div class="gallery-section reveal">
+                <div class="gallery-img" style="background-image: url('assets/images/garden.png');"></div>
+                <div class="gallery-text">
+                    <span class="accent-num">07</span>
+                    <h3>路地行灯</h3>
+                    <p class="shippori-text">
+                        温かみのある光が、帰宅する住人の足元を優しくエスコートするアプローチ。光と影の繊細なコントラストが、邸宅の奥行きを強調しつつ、深い安心感をもたらします。境界を超え、日常から非日常へと導く光の演出。<br>
+                        <small style="opacity: 0.6; font-size: 1rem;">Landscape & Garden Pathway</small>
+                    </p>
+                </div>
+            </div>
+
+            <div class="gallery-section gallery-section--reverse reveal">
+                <div class="gallery-text">
+                    <span class="accent-num">08</span>
+                    <h3>灯火の美学</h3>
+                    <p class="shippori-text">
+                        夜の帳が静かに下りる頃、巧みな照明計画によって建築が彫刻のように浮かび上がる。昼間とは一線を画す、艶やかかつ幻想的な邸宅の表情。光の中に灯る温もりは、そこに住まう誇りと深い安らぎを物語ります。<br>
+                        <small style="opacity: 0.6; font-size: 1rem;">Night Architectural Design</small>
+                    </p>
+                </div>
+                <div class="gallery-img" style="background-image: url('assets/images/night.png');"></div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-logo">蒼天建築</div>
+        <ul class="footer-nav">
+            <li><a href="index.html">HOME</a></li>
+            <li><a href="concept.html">CONCEPT</a></li>
+            <li><a href="gallery.html">GALLERY</a></li>
+            <li><a href="contact.html">CONTACT</a></li>
+        </ul>
+        <p class="copyright">&copy; 2026 SOTEN ARCHITECTURE. ALL RIGHTS RESERVED.</p>
+    </footer>
+
+    <script src="scripts/main.js"></script>
+</body>
+
+</html>
